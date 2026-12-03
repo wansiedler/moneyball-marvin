@@ -1,1 +1,7 @@
+.venv/
+venv/
+mlb/
+__pycache__/
+*.pyc
 .DS_Store
+.env
